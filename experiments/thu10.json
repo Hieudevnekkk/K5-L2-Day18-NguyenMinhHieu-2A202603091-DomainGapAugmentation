@@ -1,0 +1,21 @@
+{
+  "note": "Từ thu8 đổi màu ảnh mô phỏng theo ảnh train thật bằng FDA để giảm domain gap.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda"
+  },
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}

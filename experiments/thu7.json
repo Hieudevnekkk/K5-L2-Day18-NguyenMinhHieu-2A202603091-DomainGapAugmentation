@@ -1,0 +1,17 @@
+{
+  "note": "Từ thu6 tăng imgsz lên 640 để model thấy rõ xe và người nhỏ ở xa.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 640,
+  "freeze": 10
+}

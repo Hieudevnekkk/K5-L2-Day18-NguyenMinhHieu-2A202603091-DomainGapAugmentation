@@ -1,0 +1,17 @@
+{
+  "note": "Từ thu7 tăng lên 1200 bước vì dữ liệu nhiều hơn và có mosaic nên 400 bước có thể chưa hội tụ.",
+  "real": 3,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "fog": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 1.0
+  },
+  "offline": {},
+  "iterations": 1200,
+  "imgsz": 640,
+  "freeze": 10
+}
